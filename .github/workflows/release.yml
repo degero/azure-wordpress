@@ -90,11 +90,8 @@ jobs:
         uses: docker/metadata-action@c299e40c65443455700f0fdfc63efafe5b349051 # v5.10.0
         with:
           images: ${{ env.IMAGE }}
-          # semver patterns skip {{major}}.{{minor}} and {{major}} on prereleases automatically
           tags: |
             type=semver,pattern={{version}},value=${{ needs.build.outputs.resolved-tag }}
-            type=semver,pattern={{major}}.{{minor}},value=${{ needs.build.outputs.resolved-tag }}
-            type=semver,pattern={{major}},value=${{ needs.build.outputs.resolved-tag }}
             type=raw,value=latest,enable=${{ needs.build.outputs.is-rc != 'true' }}
 
       - name: Build and push
