@@ -2,14 +2,13 @@
 
 ## [2.0.0](https://github.com/degero/azure-wordpress/compare/v1.0.2...v2.0.0) (2026-11-27)
 
-
 ### ⚠ BREAKING CHANGES
 
-* Major version bumps of Wordpress 7.1.4 MariaDB 12.3
+- Major version bumps of Wordpress 7.1.4 MariaDB 12.3
 
 ### Features
 
-* Update Wordpress, PHP, Redis, and MariaDB ([#1](https://github.com/degero/azure-wordpress/issues/1)) ([9e25b13](https://github.com/degero/azure-wordpress/commit/9e25b13258d2621d8b1a253ef7d5412d89a4bcdf))
+- Update Wordpress, PHP, Redis, and MariaDB ([#1](https://github.com/degero/azure-wordpress/issues/1)) ([9e25b13](https://github.com/degero/azure-wordpress/commit/9e25b13258d2621d8b1a253ef7d5412d89a4bcdf))
 
 ## Changelog
 
