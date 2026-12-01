@@ -134,6 +134,13 @@ if (!defined('DISALLOW_FILE_EDIT')) {
 	define('DISALLOW_FILE_EDIT', true);
 }
 
+/* Core lives on the container's ephemeral disk and is replaced from the image on every start,
+   so WordPress must not update it itself (files would revert while the database stays ahead).
+   Update core by rebuilding and redeploying the image. Plugin/theme updates are unaffected. */
+if (!defined('WP_AUTO_UPDATE_CORE')) {
+	define('WP_AUTO_UPDATE_CORE', false);
+}
+
 /* That's all, stop editing! Happy publishing. */
 
 /** Absolute path to the WordPress directory. */
