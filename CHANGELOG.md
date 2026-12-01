@@ -2,10 +2,9 @@
 
 ## [2.0.1](https://github.com/degero/azure-wordpress/compare/v2.0.0...v2.0.1) (2026-12-01)
 
-
 ### Bug Fixes
 
-* set WP_AUTO_UPDATE_CORE to false ([#11](https://github.com/degero/azure-wordpress/issues/11)) ([93740aa](https://github.com/degero/azure-wordpress/commit/93740aa2719a0b096a335dce42c2dc18dcb08b94))
+- set WP_AUTO_UPDATE_CORE to false ([#11](https://github.com/degero/azure-wordpress/issues/11)) ([93740aa](https://github.com/degero/azure-wordpress/commit/93740aa2719a0b096a335dce42c2dc18dcb08b94))
 
 ## [2.0.0](https://github.com/degero/azure-wordpress/compare/v1.0.2...v2.0.0) (2026-11-27)
 
